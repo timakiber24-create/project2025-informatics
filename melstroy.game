@@ -1,0 +1,203 @@
+Ficus, [19.10.2025 16:23]
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пирожки от Бабушки</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background-color: #fff9e6;
+            margin: 0;
+            padding: 0;
+            color: #8b4513;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            background-color: #ffebcd;
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            border: 3px dashed #ffa500;
+        }
+        
+        h1 {
+            color: #d2691e;
+            font-size: 2.5em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .subtitle {
+            color: #a0522d;
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        
+        .section {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border-left: 5px solid #ffa500;
+        }
+        
+        h2 {
+            color: #cd853f;
+            border-bottom: 2px dotted #ffa500;
+            padding-bottom: 10px;
+        }
+        
+        .pirozhki-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        
+        .pirozhok {
+            background: #fffaf0;
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px solid #deb887;
+            text-align: center;
+            flex: 1;
+            min-width: 150px;
+        }
+        
+        .price {
+            color: #228b22;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .location {
+            background: #e6f7ff;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .map-link {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 10px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .map-link:hover {
+            background: #ff5252;
+            transform: scale(1.05);
+        }
+        
+        .benefits {
+            background: #f0fff0;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: #ffebcd;
+            border-radius: 10px;
+            font-size: 0.9em;
+        }
+        
+        .smile {
+            font-size: 1.5em;
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Пирожки от Бабушки</h1>
+            <div class="subtitle">С любовью и заботой для вас!</div>
+        </header>
+        
+        <div class="section">
+            <h2>Почему наши пирожки самые лучшие?</h2>
+            <p>Наши пирожки - это не просто еда, это кусочек домашнего тепла! Мы готовим их по старинным семейным рецептам, используя только натуральные продукты.</p>
+        </div>
+        
+        <div class="benefits">
+            <h2>Полезно и вкусно!</h2>
+            <p>🍎 <strong>Питательные</strong> - содержат витамины и полезные вещества</p>
+            <p>🌾 <strong>Натуральные</strong> - только свежие продукты без консервантов</p>
+
+Ficus, [19.10.2025 16:23]
+            <p>❤️ <strong>С любовью</strong> - каждый пирожок сделан с заботой о вас</p>
+            <p>⚡ <strong>Энергия</strong> - отлично подходят для перекуса и придают сил</p>
+        </div>
+        
+        <div class="section">
+            <h2>Наши пирожки</h2>
+            <div class="pirozhki-list">
+                <div class="pirozhok">
+                    <h3>С капустой</h3>
+                    <div class="price">50 руб.</div>
+                </div>
+                <div class="pirozhok">
+                    <h3>С мясом</h3>
+                    <div class="price">70 руб.</div>
+                </div>
+                <div class="pirozhok">
+                    <h3>С картошкой</h3>
+                    <div class="price">45 руб.</div>
+                </div>
+                <div class="pirozhok">
+                    <h3>С яблоком</h3>
+                    <div class="price">40 руб.</div>
+                </div>
+                <div class="pirozhok">
+                    <h3>С вишней</h3>
+                    <div class="price">45 руб.</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="location">
+            <h2>Приходите к нам!</h2>
+            <p>Мы находимся в самом центре Челябинска</p>
+            <p><strong>Адрес:</strong> г. Челябинск, ул. Новороссийская, 136а</p>
+            <a href="https://yandex.ru/maps/-/CDVQjNc5" class="map-link" target="_blank">
+                Посмотреть на карте
+            </a>
+        </div>
+        
+        <div class="section">
+            <h2>Готовим с душой!</h2>
+            <p>Каждое утро мы начинаем с приготовления свежего теста и начинки. Наши пирожки всегда ручной работы - именно поэтому они такие особенные!</p>
+            <p>Попробуйте и убедитесь сами - один раз попробовав наши пирожки, вы станете нашим постоянным гостем!</p>
+        </div>
+        
+        <footer>
+            <p>Ждём вас каждый день с 8:00 до 20:00</p>
+            <p>Телефон: +7 (951) 123-45-67</p>
+            <p>
+                <span class="smile">😊</span>
+                Приятного аппетита! 
+                <span class="smile">🥧</span>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
